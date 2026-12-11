@@ -44,3 +44,10 @@ This project demonstrates an automatic door opening system using a PIR sensor, A
 **Department:** Electronics and Telecommunication Engineering  
 **Semester:** 5th  
 **Program:** Seva First Innovation Challenge Program, 2026
+## Project Images
+
+### Door Open
+![Door Open](Images/door-open.jpg.jpeg)
+
+### Door Closed
+![Door Closed](Images/door-closed.jpg.jpeg)
