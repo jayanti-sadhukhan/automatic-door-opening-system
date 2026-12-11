@@ -47,10 +47,10 @@ This project demonstrates an automatic door opening system using a PIR sensor, A
 ## Project Images
 
 ### Door Open
-![Door Open](Images/door-open.jpg.jpeg)
+![Door Open](Images/door-open.jpeg)
 
 ### Door Closed
-![Door Closed](Images/door-closed.jpg.jpeg)
+![Door Closed](Images/door-closed.jpeg)
 
 
 ## Project Documents
